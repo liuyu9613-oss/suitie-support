@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>随贴技术支持 | SuiTie Support</title>
+  <title>随贴技术支持 | KeyLilt Support</title>
   <style>
     body { margin: 0; background: #f5f7fb; color: #172033; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
     main { max-width: 760px; margin: 0 auto; padding: 48px 22px 72px; }
@@ -20,7 +20,7 @@
     <nav><a href="#zh">中文</a><a href="#en">English</a></nav>
     <section id="zh" lang="zh-CN">
     <h1>随贴技术支持</h1>
-    <p class="muted">随贴是一款 iPhone 常用信息与剪贴板键盘工具。</p>
+    <p class="muted">随贴（KeyLilt，原英文名 SuiTie）是一款 iPhone 键盘、常用信息与剪贴板工具。以下分体输入功能适用于 1.1.0 及以后版本。</p>
 
     <h2>安装随贴键盘</h2>
     <ol>
@@ -32,6 +32,12 @@
     </ol>
 
     <h2>常见问题</h2>
+    <h3>如何使用分体键盘和切换语言？</h3>
+    <p>在 iOS 分配的键盘宽度足够时，输入区自动左右分体。点“键盘尺寸”可分别调整两侧宽高，或同步调整；分体／完整布局及横／竖屏分别保存尺寸。输入语言跟随系统首选语言，可与英文切换。支持 12 种语言的基础输入，但选词、联想不等同于苹果原生输入法。</p>
+
+    <h3>可以不启用完全访问吗？</h3>
+    <p>基础输入无需完全访问。读取主应用共享的本机内容、在键盘内主动导入剪贴板时需要开启。随贴不会将键入内容发送到服务器。</p>
+
     <h3>为什么密码框不显示随贴键盘？</h3>
     <p>这是 iOS 的安全限制。密码输入框和部分安全场景会自动切换到系统键盘。</p>
 
@@ -49,31 +55,40 @@
     <hr>
 
     <section id="en" lang="en">
-      <h1>SuiTie Support</h1>
-      <p class="muted">SuiTie is an iPhone utility for reusable snippets and clipboard items. The initial release currently provides a Simplified Chinese interface.</p>
+      <h1>KeyLilt Support</h1>
+      <p class="muted">KeyLilt (formerly SuiTie, called 随贴 in Simplified Chinese) brings a flexible keyboard, reusable text and your clipboard together. The split-typing features below apply to version 1.1.0 and later.</p>
 
-      <h2>Enable the SuiTie keyboard</h2>
+      <h2>Enable the KeyLilt keyboard</h2>
       <ol>
-        <li>Install and open SuiTie.</li>
+        <li>Install and open KeyLilt.</li>
         <li>Go to Settings &gt; General &gt; Keyboard &gt; Keyboards &gt; Add New Keyboard.</li>
-        <li>Select SuiTie Keyboard.</li>
+        <li>Select KeyLilt Keyboard (随贴键盘 if your system uses Simplified Chinese). Older releases use the SuiTie name.</li>
         <li>Enable Allow Full Access when the keyboard needs to read content saved locally by the main app.</li>
-        <li>In a text field, press and hold the globe key, then select SuiTie Keyboard.</li>
+        <li>In a text field, press and hold the globe key, then select KeyLilt Keyboard.</li>
       </ol>
 
       <h2>Frequently asked questions</h2>
-      <h3>Why is the SuiTie keyboard unavailable in password fields?</h3>
+      <h3>How do split typing and size settings work?</h3>
+      <p>On wider keyboard surfaces, the typing panel splits into two halves. Open Keyboard Size to adjust each half’s width and height, or synchronize both sides. Settings are remembered separately for split/full layouts and portrait/landscape. iOS controls the available keyboard width; the app cannot extend its keys into system-owned areas.</p>
+
+      <h3>Which languages can I type in?</h3>
+      <p>KeyLilt follows your primary supported system language and switches between it and English. It provides basic input for Simplified Chinese, Traditional Chinese, English, Japanese, Korean, French, German, Spanish, Portuguese, Italian, Russian and Arabic. Chinese uses pinyin candidates, Japanese offers romaji/kana and word conversion, and Korean composes syllables. Latin languages retain QWERTY with long-press accented characters. Conversion and prediction are not equivalent to Apple’s native input methods. Your saved content is not translated.</p>
+
+      <h3>Do I need Full Access?</h3>
+      <p>Basic typing works without Full Access. Enable it to use locally shared content saved by the main app and to import clipboard items from the keyboard. KeyLilt does not transmit typed content to a server.</p>
+
+      <h3>Why is the KeyLilt keyboard unavailable in password fields?</h3>
       <p>iOS switches to the system keyboard in password fields and some secure input contexts.</p>
 
       <h3>Why does copied content not appear automatically?</h3>
-      <p>iOS does not allow a third-party app to continuously monitor every copy action in the background. Open SuiTie or switch to its keyboard, then use the clipboard import control.</p>
+      <p>iOS does not allow a third-party app to continuously monitor every copy action in the background. Open KeyLilt or switch to its keyboard, then use the clipboard import control. Allow paste if iOS asks.</p>
 
       <h3>How many clipboard images are kept?</h3>
-      <p>SuiTie keeps only the latest image or screenshot. A newer image replaces the previous one; text clipboard history is unaffected.</p>
+      <p>KeyLilt keeps only the latest image or screenshot. A newer image replaces the previous one; text clipboard history is unaffected. Copy an image from the keyboard, then use Paste in an app that supports images. Optional screenshot import requires Photos permission and runs when the main app returns to the foreground.</p>
 
       <h2>Contact support</h2>
       <p>For help or feedback, open an issue on the <a href="https://github.com/liuyu9613-oss/suitie-support/issues">GitHub support page</a>.</p>
-      <p><a href="privacy.html#en">Read the SuiTie Privacy Policy</a></p>
+      <p><a href="privacy.html#en">Read the KeyLilt Privacy Policy</a></p>
     </section>
   </article>
 </main>
